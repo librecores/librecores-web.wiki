@@ -4,3 +4,4 @@ Some project ideas
 - [Code Quality Metrics](https://github.com/librecores/librecores-web/wiki/Project:-Code-Quality-Metrics)
 - [User Feedback](https://github.com/librecores/librecores-web/wiki/Project:-User-Feedback)
 - [Implement a search engine for LibreCores](https://github.com/librecores/librecores-web/issues/47)
+- [Tag Support](https://github.com/librecores/librecores-web/issues/41)
