@@ -4,11 +4,19 @@ LibreCores is participating in Google Summer of Code 2019, under the umbrella of
 
 ## Past Google Summer of Code Editions
 
-## 2018
+## 2019
 - [User Feedback](https://github.com/librecores/librecores-web/wiki/Project:-User-Feedback)
-- [Implement a search engine for LibreCores](https://github.com/librecores/librecores-web/issues/47)
-- [Classification System/Categories](https://github.com/librecores/librecores-web/issues/41)
 - [Active interaction with users](#)
+- [Notification system for users](#)
+
+### 2018
+
+#### Improve LibreCores.org in terms of Discoverability
+
+This project aims to provide a classification system for Cores. The classifications for a project can be added through a set of rules(Classification Hierarchy). The predefined hierarchy will help the user to classify the projects. A single core can have multiple classifiers. The second part of the project includes to implement a search engine feature to search through the project as well as Users and Organizations easily. The search feature meant to provide a instant search and autocomplete feature.
+
+- [Project Report](https://www.sandipbhuyan.com/blog-content/13)
+- [Proposal](https://docs.google.com/document/d/1OnZm2OjOmZ8WugchNFzx_AFUnA1N38-CvZTpBvykkgI/edit?usp=sharing)
 
 ### 2017
 
