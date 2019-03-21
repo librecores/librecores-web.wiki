@@ -1,10 +1,6 @@
 LibreCores is participating in Google Summer of Code 2019, under the umbrella of the [FOSSi Foundation](https://fossi-foundation.org). This page contains some ideas for projects. If you're interested in one of the projects, please introduce yourself on the mailing list and let us know what you're interested in, and what experience you have. You can also propose a different project, and we'll then discuss if we can find a mentor for that.
 
-## 2019 Ideas
-
-## Past Google Summer of Code Editions
-
-## 2019
+## 2019 Idea
 - [User Feedback](https://github.com/librecores/librecores-web/wiki/Project:-User-Feedback)
 - [Active interaction with users](#)
 - [Notification system for users](#)
